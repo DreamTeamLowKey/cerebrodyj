@@ -262,6 +262,8 @@ En el frontend, `branding.yaml` se traduce a **variables CSS** (`--color-primari
 
 ## 9. Modelo de datos (Postgres)
 
+> **Nota:** los nombres de tablas y campos de esta sección son orientativos. Los nombres definitivos en inglés están en [ADR 0002](../decisions/0002-idioma-de-los-nombres.md).
+
 | Tabla | Campos principales |
 |---|---|
 | `usuarios` | id, email, nombre, rol, grupos[], activo |
@@ -274,6 +276,8 @@ En el frontend, `branding.yaml` se traduce a **variables CSS** (`--color-primari
 ---
 
 ## 10. API (primer corte)
+
+> **Nota:** los nombres de rutas y campos de esta sección son orientativos. Los nombres definitivos en inglés están en [ADR 0002](../decisions/0002-idioma-de-los-nombres.md).
 
 | Método y ruta | Qué hace |
 |---|---|
