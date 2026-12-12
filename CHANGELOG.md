@@ -4,6 +4,13 @@ Todos los cambios relevantes de este proyecto se documentan aquí.
 Versionado con [Semantic Versioning](https://semver.org/).
 Este fichero lo mantiene release-please a partir de los commits convencionales.
 
+## [0.1.1](https://github.com/DreamTeamLowKey/cerebrodyj/compare/v0.1.0...v0.1.1) (2026-12-12)
+
+
+### CI
+
+* drop release-as after v0.1.0 and tidy changelog header ([#7](https://github.com/DreamTeamLowKey/cerebrodyj/issues/7)) ([5ccf611](https://github.com/DreamTeamLowKey/cerebrodyj/commit/5ccf6110d7458ee9a70ddf23d73a23b40c686db6))
+
 ## 0.1.0 (2026-12-12)
 
 
