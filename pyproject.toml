@@ -1,6 +1,6 @@
 [project]
 name = "cerebro"
-version = "0.0.0"
+version = "0.1.0"
 description = "Cerebro de proyecto: vault de notas .md consultable en lenguaje natural con citas."
 readme = "README.md"
 requires-python = ">=3.12"
