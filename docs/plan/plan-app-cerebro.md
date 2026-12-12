@@ -367,7 +367,7 @@ Duraciones orientativas para dos personas a tiempo parcial; ajustadlas tras la F
 
 | Fase | Duración | Objetivo | Entregables | Se da por terminada cuando… |
 |---|---|---|---|---|
-| **0 · Cimientos** | 2 semanas | Repo y forma de trabajar listos | Org GitHub, Claude Team, repo con CLAUDE.md, CI, release-please, plantillas; ADR-0001 a 0005; vault de ejemplo ficticio y realista; 50 preguntas de prueba | Sale la `v0.1.0` automática y cada uno ha revisado un PR del otro |
+| **0 · Cimientos** | 2 semanas | Repo y forma de trabajar listos | Org GitHub, Claude Team, repo con CLAUDE.md, CI, release-please, plantillas; ADR-0001 a 0007 (ver `docs/decisions/`); vault de ejemplo ficticio y realista; 50 preguntas de prueba | Sale la `v0.1.0` automática y cada uno ha revisado un PR del otro |
 | **1 · Núcleo** | 4–5 semanas | Leer, editar y preguntar | API + Git + editor; árbol del vault; plantillas; `/ask` en modo «todo en el prompt» con citas y «no está documentado»; login con roles; `branding.yaml` | Demo: un recién llegado ficticio resuelve 10 dudas reales solo con el cerebro |
 | **2 · Cerebro serio** | 4–5 semanas | Que escale y no filtre | Worker de indexado incremental; RAG híbrido + reordenado; permisos por carpeta con tests; log de huecos; 👍/👎; evaluación en CI | ≥90 % de las preguntas de prueba citan la nota correcta y **0 fugas** de permisos en los tests |
 | **3 · Curación** | 3–4 semanas | Que el contenido se mantenga vivo | Transcripciones → borrador → aprobación; owners y fechas de revisión con avisos; bandeja del Editor; analítica básica | Un Editor procesa una reunión en <10 min y ve qué falta documentar |
@@ -427,7 +427,7 @@ Duraciones orientativas para dos personas a tiempo parcial; ajustadlas tras la F
 | 1 | Crear organización GitHub, repo privado, proteger `main`; contratar Claude Team y crear el Project compartido (versión clásica) | A | Todo accesible para los dos |
 | 1–2 | `CLAUDE.md`, `.claude/rules/`, plantillas de issue y PR, `docs/lessons-learned.md` vacío con formato | B | PR #1 revisado por A |
 | 2–3 | CI (lint + tests), release-please, Action de Claude | A | Primera release automática `v0.1.0` |
-| 3–4 | ADR-0001 stack · 0002 vault en Git · 0003 pgvector · 0004 capa LLM · 0005 una instancia por cliente | Ambos | 5 ADRs fusionados |
+| 3–4 | ADRs de stack: 0003 vault en Git · 0004 pgvector · 0005 capa LLM · 0006 una instancia por cliente · 0007 frontend (0001 y 0002 ya cubren los ADRs y el idioma de los nombres) | Ambos | 5 ADRs fusionados |
 | 4–5 | Definir la estructura del vault por defecto, la cabecera YAML y las 8 plantillas | Ambos | `/templates/vault/` |
 | 5–7 | Escribir un **vault ficticio realista** (un proyecto inventado con roles, herramientas, tickets y 3 actas) | B | Material para probar todo lo demás |
 | 6–8 | Esqueleto FastAPI: leer vault, `GET /vault/arbol`, `GET /vault/nota`, guardar con commit | A | API mínima con tests |

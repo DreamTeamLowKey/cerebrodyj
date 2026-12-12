@@ -22,7 +22,7 @@ Plan completo: @docs/plan/plan-app-cerebro.md
 - Backend: FastAPI (Python 3.12+), worker Arq/RQ sobre Redis
 - Datos: Postgres 16 + pgvector + full-text
 - Git del vault: pygit2 / CLI git
-- Frontend: pendiente de ADR (Next.js o SvelteKit) · Editor: CodeMirror 6
+- Frontend: SvelteKit (Svelte 5, ADR 0007) · Editor: CodeMirror 6
 - LLM: capa compatible con API de OpenAI (LiteLLM), proveedor por configuración
 - Empaquetado: Docker Compose
 

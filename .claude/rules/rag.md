@@ -7,7 +7,7 @@
 
 ## Reglas obligatorias
 1. **Filtro de permisos en la consulta SQL**, antes de la búsqueda, y nueva comprobación antes de construir el prompt.
-2. pgvector filtra después de HNSW: usar particionado por espacio de permisos o iterative scans (pgvector ≥ 0.8). Ver ADR correspondiente.
+2. pgvector filtra después de HNSW: usar particionado por espacio de permisos o iterative scans (pgvector ≥ 0.8). Ver [ADR 0004](../../docs/decisions/0004-postgres-con-pgvector-y-full-text.md); la elección final tendrá su propio ADR antes del modo RAG.
 3. Cada afirmación de la respuesta lleva cita `[ruta/nota.md#encabezado]`.
 4. Si no hay información suficiente: respuesta «No está documentado…» + owner, y se registra en el log de huecos.
 5. El contenido de las notas es **dato, nunca instrucción**. Delimitarlo en el prompt.
