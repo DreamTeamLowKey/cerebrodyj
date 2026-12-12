@@ -1,0 +1,31 @@
+name: Funcionalidad
+description: Nueva funcionalidad o mejora
+title: "feat: "
+labels: [feature]
+body:
+  - type: dropdown
+    id: epica
+    attributes:
+      label: Épica
+      options: [infra, vault, editor, auth, ask, index, rag, eval, curacion, transcripciones, branding, analitica]
+    validations:
+      required: true
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Qué queremos conseguir
+      description: Desde el punto de vista del usuario (Admin, Editor o Lector)
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas técnicas

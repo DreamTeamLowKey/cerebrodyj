@@ -1,0 +1,25 @@
+name: Decisión pendiente
+description: Algo que hay que decidir y que acabará en un ADR
+title: "decision: "
+labels: [decision]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué hay que decidir y por qué
+    validations:
+      required: true
+  - type: textarea
+    id: opciones
+    attributes:
+      label: Opciones que vemos
+      value: |
+        - A:
+        - B:
+  - type: input
+    id: fecha
+    attributes:
+      label: Fecha límite para decidir
+  - type: markdown
+    attributes:
+      value: "Cuando se decida, crea el ADR con `/adr` y enlázalo aquí antes de cerrar el issue."
