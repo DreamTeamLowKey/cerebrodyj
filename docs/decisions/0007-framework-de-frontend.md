@@ -1,12 +1,10 @@
 ---
-status: propuesto
+status: aceptado
 date: 2026-12-12
 decision-makers: [dev-a, dev-b]
 ---
 
-# Framework de frontend: Next.js o SvelteKit
-
-> **Pendiente de decidir.** Este ADR recoge la comparativa y una recomendación. La decisión la tomáis los dos; hasta entonces sigue en `propuesto`.
+# Framework de frontend: SvelteKit
 
 ## Contexto y problema
 
@@ -30,18 +28,26 @@ El plan (§3) deja el frontend entre **Next.js** y **SvelteKit**, con el criteri
 
 ## Decisión
 
-**Sin decidir.** Recomendación: **elegid el que al menos uno de los dos ya conozca bien**. Si ninguno conoce ninguno, o los dos conocéis ambos por igual, la recomendación es **SvelteKit** con `adapter-node` (o `adapter-static` si basta con una SPA), por estas razones:
+Elegimos **B: SvelteKit**, con `adapter-node` (o `adapter-static` si basta con una SPA servida por Caddy), porque:
 
-- El frontend es fino y no aprovecha lo que hace fuerte a Next.js (React Server Components, rutas de servidor, caché de datos), que además añade complejidad.
-- Menos código y menos conceptos para las pantallas del MVP (plan §8), con estilos y variables CSS nativos en cada componente.
-- Imagen más ligera y despliegue sin depender de convenciones pensadas para Vercel.
+- El frontend es fino y no aprovecha lo que hace fuerte a Next.js (React Server Components, rutas de servidor, caché de datos), que además añade complejidad. Toda la lógica está en FastAPI.
+- Menos código y menos conceptos para las pantallas del MVP (plan §8), con estilos locales y variables CSS de `branding.yaml` de forma natural.
+- Imagen más ligera y despliegue en Docker sin depender de convenciones pensadas para Vercel.
 
-Lo que inclinaría a **Next.js**: que alguno de los dos ya trabaje con React, querer un ecosistema de componentes más amplio (librerías de UI accesibles, renderizado de Markdown, envoltorios de CodeMirror) o priorizar la contratación futura de perfiles React.
+Reglas concretas:
 
-### Consecuencias (de cualquiera de las dos)
+1. **Svelte 5** (runes) y **TypeScript**.
+2. **Sin lógica de negocio ni acceso a datos en el frontend**: todo pasa por la API. Las rutas de servidor de SvelteKit no se usan salvo para servir la app.
+3. **CodeMirror 6** se integra directamente (es JS puro), envuelto en un único componente.
+4. Tema y textos según `codigo.md`: solo variables CSS desde `branding.yaml` y textos centralizados.
+
+### Consecuencias
 
 - Positiva: desbloquea la página mínima de la demo y la épica `editor`.
-- Negativa: cambiar de framework más adelante supone reescribir la web; por eso conviene decidir antes de la Fase 1.
+- Positiva: menos código que mantener entre dos personas.
+- Negativa: ecosistema más pequeño que React; algunos componentes habrá que hacerlos a mano.
+- Negativa: Claude Code tiene algo menos de soltura con la sintaxis reciente de Svelte 5; conviene revisarlo en PR y apuntar lecciones si da problemas.
+- Negativa: cambiar de framework más adelante supone reescribir la web.
 
 ## Pros y contras de las opciones
 
@@ -65,4 +71,4 @@ Lo que inclinaría a **Next.js**: que alguno de los dos ya trabaje con React, qu
 
 - Plan §3 (stack), §7 (variables CSS desde `branding.yaml`), §8 (pantallas del MVP), §15 (días 8–10).
 - `.claude/rules/codigo.md`, «Frontend (apps/web)».
-- Al decidir: cambiar `status`, completar «Decisión» y «Consecuencias», y actualizar la línea «Frontend» de `CLAUDE.md`.
+- Decidido por Guan en el hilo del proyecto el 2026-12-12; pendiente de la revisión del otro desarrollador en el PR.
