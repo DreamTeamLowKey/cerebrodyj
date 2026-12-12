@@ -16,3 +16,5 @@ jobs:
         with:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
+          # Optional PAT so CI runs on release PRs (GITHUB_TOKEN-created PRs do not trigger workflows).
+          token: ${{ secrets.RELEASE_PLEASE_TOKEN || github.token }}

@@ -26,4 +26,6 @@ uv run pytest
 
 ## Forma de trabajar
 
-Issue → rama → commits convencionales → PR → revisión → squash merge → release automática (release-please abre un PR de versión; al fusionarlo crea el tag y la Release). Detalle en [`.claude/rules/git.md`](.claude/rules/git.md) y [`.claude/rules/docs.md`](.claude/rules/docs.md).
+Issue → rama → commits convencionales → PR → revisión → squash merge → release automática (release-please abre un PR de versión; al fusionarlo crea el tag y la Release).
+
+Para que la CI se ejecute sola en los PRs de versión, crea el secreto de Actions `RELEASE_PLEASE_TOKEN` con un token fine-grained (permisos *Contents* y *Pull requests* en escritura sobre este repo). Sin él, hay que cerrar y reabrir el PR de versión para lanzar la CI. Detalle en [`.claude/rules/git.md`](.claude/rules/git.md) y [`.claude/rules/docs.md`](.claude/rules/docs.md).
