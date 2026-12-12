@@ -36,7 +36,7 @@ Elegimos **B: SvelteKit**, con `adapter-node` (o `adapter-static` si basta con u
 
 Reglas concretas:
 
-1. **Svelte 5** (runes) y **TypeScript**.
+1. **Svelte 5** (runes), la versión actual. Usar TypeScript o JavaScript con JSDoc queda para el PR que cree `apps/web`.
 2. **Sin lógica de negocio ni acceso a datos en el frontend**: todo pasa por la API. Las rutas de servidor de SvelteKit no se usan salvo para servir la app.
 3. **CodeMirror 6** se integra directamente (es JS puro), envuelto en un único componente.
 4. Tema y textos según `codigo.md`: solo variables CSS desde `branding.yaml` y textos centralizados.
