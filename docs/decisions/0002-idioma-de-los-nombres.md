@@ -1,5 +1,5 @@
 ---
-status: propuesto
+status: aceptado
 date: 2026-12-12
 decision-makers: [dev-a, dev-b]
 ---
