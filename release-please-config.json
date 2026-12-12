@@ -5,20 +5,54 @@
   "bump-minor-pre-major": true,
   "bump-patch-for-minor-pre-major": false,
   "changelog-sections": [
-    { "type": "feat", "section": "Novedades" },
-    { "type": "fix", "section": "Correcciones" },
-    { "type": "perf", "section": "Rendimiento" },
-    { "type": "refactor", "section": "Refactorización" },
-    { "type": "docs", "section": "Documentación" },
-    { "type": "test", "section": "Tests" },
-    { "type": "ci", "section": "CI" },
-    { "type": "build", "section": "Build" },
-    { "type": "chore", "section": "Mantenimiento" }
+    {
+      "type": "feat",
+      "section": "Novedades"
+    },
+    {
+      "type": "fix",
+      "section": "Correcciones"
+    },
+    {
+      "type": "perf",
+      "section": "Rendimiento"
+    },
+    {
+      "type": "refactor",
+      "section": "Refactorización"
+    },
+    {
+      "type": "docs",
+      "section": "Documentación"
+    },
+    {
+      "type": "test",
+      "section": "Tests"
+    },
+    {
+      "type": "ci",
+      "section": "CI"
+    },
+    {
+      "type": "build",
+      "section": "Build"
+    },
+    {
+      "type": "chore",
+      "section": "Mantenimiento"
+    }
   ],
   "packages": {
     ".": {
       "package-name": "cerebro",
-      "release-as": "0.1.0"
+      "release-as": "0.1.0",
+      "extra-files": [
+        {
+          "type": "toml",
+          "path": "uv.lock",
+          "jsonpath": "$.package[?(@.name.value=='cerebro')].version"
+        }
+      ]
     }
   }
 }
