@@ -1,5 +1,9 @@
 # Changelog
 
+Todos los cambios relevantes de este proyecto se documentan aquí.
+Versionado con [Semantic Versioning](https://semver.org/).
+Este fichero lo mantiene release-please a partir de los commits convencionales.
+
 ## 0.1.0 (2026-12-12)
 
 
@@ -20,9 +24,3 @@
 ### Mantenimiento
 
 * initial repo structure and shared Claude context ([a97b081](https://github.com/DreamTeamLowKey/cerebrodyj/commit/a97b081add8f45155d9f51778cea5b2d4dfe9406))
-
-## Changelog
-
-Todos los cambios relevantes de este proyecto se documentan aquí.
-Versionado con [Semantic Versioning](https://semver.org/).
-Este fichero lo mantiene release-please a partir de los commits convencionales.
