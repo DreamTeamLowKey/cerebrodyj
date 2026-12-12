@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "release-type": "python",
+  "include-v-in-tag": true,
+  "bump-minor-pre-major": true,
+  "bump-patch-for-minor-pre-major": false,
+  "changelog-sections": [
+    { "type": "feat", "section": "Novedades" },
+    { "type": "fix", "section": "Correcciones" },
+    { "type": "perf", "section": "Rendimiento" },
+    { "type": "refactor", "section": "Refactorización" },
+    { "type": "docs", "section": "Documentación" },
+    { "type": "test", "section": "Tests" },
+    { "type": "ci", "section": "CI" },
+    { "type": "build", "section": "Build" },
+    { "type": "chore", "section": "Mantenimiento" }
+  ],
+  "packages": {
+    ".": {
+      "package-name": "cerebro",
+      "release-as": "0.1.0"
+    }
+  }
+}

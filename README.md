@@ -12,7 +12,18 @@ App web que se despliega una vez por proyecto/cliente: el conocimiento del proye
 1. Clona el repo.
 2. Instala [Claude Code](https://code.claude.com/docs) y abre el repo: `claude` desde la raíz. Leerá `CLAUDE.md`, las reglas de `.claude/rules/` y las skills de `.claude/skills/` automáticamente.
 3. Para notas personales que no deben subirse, crea `CLAUDE.local.md` (está en `.gitignore`).
+4. Instala [uv](https://docs.astral.sh/uv/) y ejecuta `uv sync` para crear el entorno de Python.
+5. Copia `.env.example` a `.env` y rellena los valores cuando los necesites.
+
+### Comprobaciones locales (las mismas que la CI)
+
+```bash
+uv run ruff check
+uv run ruff format --check
+uv run mypy
+uv run pytest
+```
 
 ## Forma de trabajar
 
-Issue → rama → commits convencionales → PR → revisión → squash merge → release automática. Detalle en [`.claude/rules/git.md`](.claude/rules/git.md) y [`.claude/rules/docs.md`](.claude/rules/docs.md).
+Issue → rama → commits convencionales → PR → revisión → squash merge → release automática (release-please abre un PR de versión; al fusionarlo crea el tag y la Release). Detalle en [`.claude/rules/git.md`](.claude/rules/git.md) y [`.claude/rules/docs.md`](.claude/rules/docs.md).
